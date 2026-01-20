@@ -185,3 +185,4 @@ MIT License. See `LICENSE` file. -> check if this is correct for our case
 * [Zarr](https://zarr.readthedocs.io/en/stable/)
 * [Xarray](https://docs.xarray.dev/en/stable/)
 * [Dask](https://docs.dask.org/en/stable/)
+
