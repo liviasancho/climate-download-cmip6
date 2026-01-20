@@ -29,7 +29,7 @@ This tool provides a reproducible and efficient workflow for accessing CMIP6 cli
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/lammoc/cmip6_downloader.git -> change path in github
+git clone https://github.com/liviasancho/climate-download-cmip6.git -> change path in github
 cd cmip6_downloader
 ```
 
@@ -187,5 +187,6 @@ MIT License. See `LICENSE` file. -> check if this is correct for our case
 * [Zarr](https://zarr.readthedocs.io/en/stable/)
 * [Xarray](https://docs.xarray.dev/en/stable/)
 * [Dask](https://docs.dask.org/en/stable/)
+
 
 
