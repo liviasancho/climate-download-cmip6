@@ -1,12 +1,14 @@
 # climate-download-cmip6
 
-A modular and parallelized Python environment to download and preprocess CMIP6 datasets using cloud-hosted catalogs from [Pangeo](https://pangeo.io/) in AWS and Google Cloud. The pipeline reads the csv catalog provided in https://pangeo-data.github.io/pangeo-cmip6-cloud/accessing_data.html, filters by user-defined models, experiments, variables, and frequency, then downloads and saves the datasets incrementally in Zarr format.
+A modular and parallelized Python environment to download and preprocess CMIP6 datasets using cloud-hosted catalogs from [Pangeo](https://pangeo.io/) in AWS and Google Cloud. The pipeline reads the CSV catalog at https://pangeo-data.github.io/pangeo-cmip6-cloud/accessing_data.html, filters by user-defined models, experiments, variables, and frequency, and then downloads and saves the datasets incrementally in Zarr format.
+
+This repository was created within a research project funded by CNPq, focused on creating georeferenced maps that classify the areas of the country most vulnerable to extreme weather events, identify the type of event associated with each region, and classify the type of vulnerability (social, environmental, or socio-environmental).
 
 ---
 
 ## 🌐 Overview
 
-This tool provides a reproducible and efficient workflow for accessing CMIP6 climate models outputs from cloud storage (AWS or Google Cloud). It is particularly suited for researchers who need:
+This tool provides a reproducible and efficient workflow for accessing CMIP6 climate model outputs from cloud storage (AWS or Google Cloud). It is particularly suited for researchers who need:
 
 * A flexible and customizable pipeline
 * Preprocessed and cropped outputs
@@ -89,7 +91,7 @@ This will:
 
 * Load both AWS and Google CMIP6 catalogs
 * Apply the same filters defined in src/config.py
-* Normalize, sort and compare entries
+* Normalize, sort, and compare entries
 * Save two filtered catalog files based on src/config.py (1) 
 * Save two CSV files showing what is present in Google but not in AWS, and vice versa (2)
 
@@ -161,7 +163,7 @@ EC-Earth3_ssp585_r1i1p1f1_day_tasmax_gn_20220101.zarr
 * ❌ **ZarrError**: check write permissions or chunk overlap.
 * ❌ **Missing variable**: check `variable_id` matches `table_id`.
 * ❌ **Memory issues**: reduce thread count or chunk size.
-* ❌ **Connection error**: try switching catalog between AWS/Google.
+* ❌ **Connection error**: try switching the catalog between AWS/Google.
 
 ---
 
@@ -185,4 +187,5 @@ MIT License. See `LICENSE` file. -> check if this is correct for our case
 * [Zarr](https://zarr.readthedocs.io/en/stable/)
 * [Xarray](https://docs.xarray.dev/en/stable/)
 * [Dask](https://docs.dask.org/en/stable/)
+
 
